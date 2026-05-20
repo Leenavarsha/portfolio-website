@@ -1,0 +1,171 @@
+/* Reset and Globals */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Sections layout */
+.section-block {
+    padding: 60px 0;
+}
+
+.bg-white { background-color: #ffffff; }
+.bg-light { background-color: #f4f4f4; }
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #222;
+}
+
+/* Navbar Layout */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+}
+
+/* Hero Section layout */
+.profile-hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #eef2f3;
+}
+
+.profile-avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #fff;
+}
+
+.tagline {
+    color: #007bff;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.bio {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #666;
+}
+
+/* Education Layout */
+.edu-item {
+    text-align: center;
+}
+
+.school { color: #555; font-weight: 600; }
+.dates { color: #888; font-size: 0.9rem; }
+
+/* Skills Grid Layout */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    list-style: none;
+}
+
+.skills-grid li {
+    background: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Projects Layout */
+.project-list {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.project-item {
+    background: #fdfdfd;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 6px;
+}
+
+/* Basic Contact Form layout */
+style>
+  #contact {
+    padding: 40px;
+    background-color: #f4f4f4;
+    text-align: center;
+  }
+
+  #contact h2 {
+    color: #333;
+    margin-bottom: 20px;
+  }
+
+  .contact-info p {
+    font-size: 18px;
+    margin: 10px 0;
+  }
+
+  .contact-info a {
+    color: blue;
+    text-decoration: none;
+  }
+
+  .contact-info a:hover {
+    text-decoration: underline;
+  }
+
+/* Footer layout */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: #fff;
+    font-size: 0.9rem;
+}
